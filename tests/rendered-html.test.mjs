@@ -22,7 +22,7 @@ async function render() {
   );
 }
 
-test("server-renders the MenuMobi concept and both purchase paths", async () => {
+test("server-renders the MenuMobi concept and all purchase paths", async () => {
   const response = await render();
   assert.equal(response.status, 200);
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
@@ -35,6 +35,8 @@ test("server-renders the MenuMobi concept and both purchase paths", async () => 
   assert.match(html, />EN<\/button>/);
   assert.match(html, /https:\/\/buy\.stripe\.com\/aFadR8872epdcz719y2Ry02/);
   assert.match(html, /https:\/\/buy\.stripe\.com\/aFa6oG8725SH0QpcSg2Ry01/);
+  assert.match(html, /https:\/\/buy\.stripe\.com\/00wbJ04UQ4OD7eN4lK2Ry03/);
+  assert.match(html, /3-punkti audit · alates 1 €/);
   assert.match(html, /Broneeri piloot · 1 €/);
   assert.match(html, /Maksa kohe · 19 €/);
 });

@@ -63,6 +63,7 @@ h1 { font-size: clamp(80px, 14vw, 164px); line-height: .78; }
 .sales-actions { display: flex; flex: 0 0 auto; flex-direction: column; gap: 9px; min-width: 220px; }
 .sales-actions a { border-radius: 999px; padding: 14px 22px; text-align: center; font-weight: 900; transition: transform .2s ease; }
 .sales-actions a:hover { transform: translateY(-2px); }
+.sales-actions .audit { background: var(--ink); color: #fff; }
 .sales-actions .reserve { background: var(--tomato); color: #fff; }
 .sales-actions .full { border: 1px solid var(--ink); color: var(--ink); }
 footer { display: grid; grid-template-columns: 1fr auto; gap: 20px 60px; padding: 50px max(24px, calc((100vw - 1180px) / 2)); background: var(--ink); color: #fff; }

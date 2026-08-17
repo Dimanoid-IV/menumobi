@@ -24,7 +24,8 @@ const copy = {
     open: "E–L · 10:00–22:00",
     discount: "Soodustused pensionäridele ja paljulapselistele peredele.",
     sellTitle: "Soovid sellist menüüd oma kohvikule?",
-    sellText: "Broneeri piloot 1 € eest — sissemakse arvestatakse täielikult 19 € käivitushinna sisse. Kolm keelt, sinu menüü ja QR-kood. Kuutasu puudub.",
+    sellText: "Vali 3-punkti audit summaga alates 1 €, broneeri piloot 1 € eest või telli kogu menüü 19 €. Kolm keelt, sinu menüü ja QR-kood. Kuutasu puudub.",
+    auditCta: "3-punkti audit · alates 1 €",
     reserveCta: "Broneeri piloot · 1 €",
     sellCta: "Maksa kohe · 19 €",
   },
@@ -47,7 +48,8 @@ const copy = {
     open: "Пн–Сб · 10:00–22:00",
     discount: "Скидки пенсионерам и многодетным семьям.",
     sellTitle: "Хотите такое меню для своего кафе?",
-    sellText: "Забронируйте пилот за 1 € — депозит полностью засчитывается в стоимость запуска 19 €. Три языка, ваше меню и QR-код. Без абонентской платы.",
+    sellText: "Выберите аудит из 3 пунктов за любую сумму от 1 €, бронь пилота за 1 € или готовое меню за 19 €. Три языка, ваше меню и QR-код. Без абонентской платы.",
+    auditCta: "Аудит из 3 пунктов · от 1 €",
     reserveCta: "Забронировать · 1 €",
     sellCta: "Оплатить полностью · 19 €",
   },
@@ -70,7 +72,8 @@ const copy = {
     open: "Mon–Sat · 10:00–22:00",
     discount: "Discounts for seniors and large families.",
     sellTitle: "Want a menu like this for your café?",
-    sellText: "Reserve a pilot for €1 — fully credited toward the €19 setup. Three languages, your menu and a QR code. No subscription.",
+    sellText: "Choose a 3-point audit for any amount from €1, reserve a pilot for €1, or order the full menu for €19. Three languages, your menu and a QR code. No subscription.",
+    auditCta: "3-point audit · from €1",
     reserveCta: "Reserve pilot · €1",
     sellCta: "Pay in full · €19",
   },
@@ -165,6 +168,7 @@ export default function Home() {
           <p>{t.sellText}</p>
         </div>
         <div className="sales-actions">
+          <a className="audit" href="https://buy.stripe.com/00wbJ04UQ4OD7eN4lK2Ry03">{t.auditCta}</a>
           <a className="reserve" href="https://buy.stripe.com/aFadR8872epdcz719y2Ry02">{t.reserveCta}</a>
           <a className="full" href="https://buy.stripe.com/aFa6oG8725SH0QpcSg2Ry01">{t.sellCta}</a>
         </div>
