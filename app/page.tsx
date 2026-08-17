@@ -23,6 +23,9 @@ const copy = {
     ask: "Küsi pakkumist",
     open: "E–L · 10:00–22:00",
     discount: "Soodustused pensionäridele ja paljulapselistele peredele.",
+    sellTitle: "Soovid sellist menüüd oma kohvikule?",
+    sellText: "19 € ühekordne käivitus: kolm keelt, sinu road ja hinnad, QR-kood ning esimene menüü sisestamine. Kuutasu puudub.",
+    sellCta: "Telli käivitus · 19 €",
   },
   ru: {
     demo: "Концепт-демо · неофициальное меню",
@@ -42,6 +45,9 @@ const copy = {
     ask: "Запросить предложение",
     open: "Пн–Сб · 10:00–22:00",
     discount: "Скидки пенсионерам и многодетным семьям.",
+    sellTitle: "Хотите такое меню для своего кафе?",
+    sellText: "Разовый запуск за 19 €: три языка, ваши блюда и цены, QR-код и первое заполнение меню. Без абонентской платы.",
+    sellCta: "Заказать запуск · 19 €",
   },
   en: {
     demo: "Concept demo · not the official menu",
@@ -61,6 +67,9 @@ const copy = {
     ask: "Ask for an offer",
     open: "Mon–Sat · 10:00–22:00",
     discount: "Discounts for seniors and large families.",
+    sellTitle: "Want a menu like this for your café?",
+    sellText: "€19 one-time setup: three languages, your dishes and prices, a QR code and the first menu upload. No subscription.",
+    sellCta: "Order setup · €19",
   },
 } as const;
 
@@ -145,6 +154,15 @@ export default function Home() {
         </div>
         <a href="mailto:illro@hot.ee?subject=Peo%20või%20cateringi%20päring">{t.ask}</a>
       </section>
+
+      <aside className="sales-card">
+        <div>
+          <span>MenuMobi</span>
+          <h2>{t.sellTitle}</h2>
+          <p>{t.sellText}</p>
+        </div>
+        <a href="https://buy.stripe.com/aFa6oG8725SH0QpcSg2Ry01">{t.sellCta}</a>
+      </aside>
 
       <footer>
         <div><strong>Kohvik-baar Seitse C</strong><span>Lauteri 7C, Tallinn</span></div>
