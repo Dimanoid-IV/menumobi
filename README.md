@@ -15,8 +15,8 @@ information. It is not an official menu and is not affiliated with the café.
 
 ## Launch offer
 
-- **3-point mobile menu audit — pay what you want from €1**:
-  [get an audit](https://buy.stripe.com/00wbJ04UQ4OD7eN4lK2Ry03)
+- **3-point mobile menu audit — €1 once**:
+  [get an audit](https://buy.stripe.com/aFa5kC9b61CreHf8C02Ry04)
 - **€19 one-time setup** — no subscription:
   [order MenuMobi](https://buy.stripe.com/aFa6oG8725SH0QpcSg2Ry01)
 - **€1 pilot reservation** — fully credited toward the €19 setup:
