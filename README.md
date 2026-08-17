@@ -4,6 +4,8 @@ MenuMobi is a small, fixed-price service for cafés that need a clear mobile
 menu without another monthly subscription. The delivered menu can include
 Estonian, Russian, and English, a QR code, contact details, and directions.
 
+![MenuMobi mobile QR-menu concept](public/menumobi-marketplace.png)
+
 ## Live concept
 
 [Open the trilingual mobile demo](https://menumobi-seitse-c-demo.popartee.chatgpt.site)
