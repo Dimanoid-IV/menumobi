@@ -60,8 +60,11 @@ h1 { font-size: clamp(80px, 14vw, 164px); line-height: .78; }
 .sales-card span { color: var(--tomato); font-size: 12px; font-weight: 900; letter-spacing: .16em; text-transform: uppercase; }
 .sales-card h2 { margin-top: 8px; font-size: clamp(30px, 4vw, 52px); }
 .sales-card p { max-width: 720px; margin: 14px 0 0; color: #666d61; line-height: 1.55; }
-.sales-card > a { flex: 0 0 auto; border-radius: 999px; background: var(--tomato); color: #fff; padding: 16px 24px; font-weight: 900; transition: transform .2s ease; }
-.sales-card > a:hover { transform: translateY(-2px); }
+.sales-actions { display: flex; flex: 0 0 auto; flex-direction: column; gap: 9px; min-width: 220px; }
+.sales-actions a { border-radius: 999px; padding: 14px 22px; text-align: center; font-weight: 900; transition: transform .2s ease; }
+.sales-actions a:hover { transform: translateY(-2px); }
+.sales-actions .reserve { background: var(--tomato); color: #fff; }
+.sales-actions .full { border: 1px solid var(--ink); color: var(--ink); }
 footer { display: grid; grid-template-columns: 1fr auto; gap: 20px 60px; padding: 50px max(24px, calc((100vw - 1180px) / 2)); background: var(--ink); color: #fff; }
 footer div { display: flex; flex-direction: column; gap: 7px; }
 footer div:nth-child(2) { text-align: right; }
@@ -77,7 +80,7 @@ footer p { grid-column: 1 / -1; margin: 24px 0 0; padding-top: 24px; border-top:
   .events { align-items: flex-start; flex-direction: column; padding: 34px 26px; }
   .events > a { width: 100%; }
   .sales-card { align-items: flex-start; flex-direction: column; padding: 30px 26px; }
-  .sales-card > a { width: 100%; text-align: center; }
+  .sales-actions { width: 100%; }
   footer { grid-template-columns: 1fr; }
   footer div:nth-child(2) { text-align: left; }
   footer p { grid-column: 1; }

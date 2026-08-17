@@ -24,8 +24,9 @@ const copy = {
     open: "E–L · 10:00–22:00",
     discount: "Soodustused pensionäridele ja paljulapselistele peredele.",
     sellTitle: "Soovid sellist menüüd oma kohvikule?",
-    sellText: "19 € ühekordne käivitus: kolm keelt, sinu road ja hinnad, QR-kood ning esimene menüü sisestamine. Kuutasu puudub.",
-    sellCta: "Telli käivitus · 19 €",
+    sellText: "Broneeri piloot 1 € eest — sissemakse arvestatakse täielikult 19 € käivitushinna sisse. Kolm keelt, sinu menüü ja QR-kood. Kuutasu puudub.",
+    reserveCta: "Broneeri piloot · 1 €",
+    sellCta: "Maksa kohe · 19 €",
   },
   ru: {
     demo: "Концепт-демо · неофициальное меню",
@@ -46,8 +47,9 @@ const copy = {
     open: "Пн–Сб · 10:00–22:00",
     discount: "Скидки пенсионерам и многодетным семьям.",
     sellTitle: "Хотите такое меню для своего кафе?",
-    sellText: "Разовый запуск за 19 €: три языка, ваши блюда и цены, QR-код и первое заполнение меню. Без абонентской платы.",
-    sellCta: "Заказать запуск · 19 €",
+    sellText: "Забронируйте пилот за 1 € — депозит полностью засчитывается в стоимость запуска 19 €. Три языка, ваше меню и QR-код. Без абонентской платы.",
+    reserveCta: "Забронировать · 1 €",
+    sellCta: "Оплатить полностью · 19 €",
   },
   en: {
     demo: "Concept demo · not the official menu",
@@ -68,8 +70,9 @@ const copy = {
     open: "Mon–Sat · 10:00–22:00",
     discount: "Discounts for seniors and large families.",
     sellTitle: "Want a menu like this for your café?",
-    sellText: "€19 one-time setup: three languages, your dishes and prices, a QR code and the first menu upload. No subscription.",
-    sellCta: "Order setup · €19",
+    sellText: "Reserve a pilot for €1 — fully credited toward the €19 setup. Three languages, your menu and a QR code. No subscription.",
+    reserveCta: "Reserve pilot · €1",
+    sellCta: "Pay in full · €19",
   },
 } as const;
 
@@ -161,7 +164,10 @@ export default function Home() {
           <h2>{t.sellTitle}</h2>
           <p>{t.sellText}</p>
         </div>
-        <a href="https://buy.stripe.com/aFa6oG8725SH0QpcSg2Ry01">{t.sellCta}</a>
+        <div className="sales-actions">
+          <a className="reserve" href="https://buy.stripe.com/aFadR8872epdcz719y2Ry02">{t.reserveCta}</a>
+          <a className="full" href="https://buy.stripe.com/aFa6oG8725SH0QpcSg2Ry01">{t.sellCta}</a>
+        </div>
       </aside>
 
       <footer>
